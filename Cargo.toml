@@ -1,0 +1,12 @@
+[package]
+name = "memory_sampler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clap = { version = "4.0", features = ["derive"] }
+serde = { version = "1.0", features = ["derive"] }
+tokio = { version = "1.0", features = ["full"] }
+chrono = { version = "0.4", features = ["serde"] }
+sysinfo = "0.36"
+anyhow = "1.0"
